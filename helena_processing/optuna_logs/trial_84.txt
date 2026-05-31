@@ -1,0 +1,62 @@
+* [epoch] 0   [val] 0.332 [test] 0.336
+* [epoch] 1   [val] 0.351 [test] 0.356
+* [epoch] 2   [val] 0.362 [test] 0.368
+* [epoch] 3   [val] 0.367 [test] 0.378
+* [epoch] 4   [val] 0.374 [test] 0.385
+* [epoch] 5   [val] 0.379 [test] 0.388
+* [epoch] 6   [val] 0.382 [test] 0.391
+* [epoch] 7   [val] 0.384 [test] 0.395
+* [epoch] 8   [val] 0.385 [test] 0.397
+* [epoch] 9   [val] 0.386 [test] 0.399
+* [epoch] 10  [val] 0.388 [test] 0.400
+  [epoch] 11  [val] 0.387 [test] 0.402
+* [epoch] 12  [val] 0.389 [test] 0.400
+* [epoch] 13  [val] 0.390 [test] 0.404
+* [epoch] 14  [val] 0.390 [test] 0.404
+* [epoch] 15  [val] 0.392 [test] 0.404
+* [epoch] 16  [val] 0.393 [test] 0.406
+  [epoch] 17  [val] 0.392 [test] 0.405
+  [epoch] 18  [val] 0.391 [test] 0.406
+  [epoch] 19  [val] 0.393 [test] 0.406
+* [epoch] 20  [val] 0.394 [test] 0.407
+* [epoch] 21  [val] 0.394 [test] 0.408
+* [epoch] 22  [val] 0.395 [test] 0.406
+  [epoch] 23  [val] 0.394 [test] 0.407
+* [epoch] 24  [val] 0.395 [test] 0.407
+  [epoch] 25  [val] 0.395 [test] 0.409
+  [epoch] 26  [val] 0.395 [test] 0.407
+  [epoch] 27  [val] 0.395 [test] 0.408
+* [epoch] 28  [val] 0.396 [test] 0.408
+* [epoch] 29  [val] 0.397 [test] 0.410
+  [epoch] 30  [val] 0.396 [test] 0.409
+  [epoch] 31  [val] 0.395 [test] 0.409
+  [epoch] 32  [val] 0.396 [test] 0.410
+* [epoch] 33  [val] 0.397 [test] 0.411
+  [epoch] 34  [val] 0.397 [test] 0.411
+  [epoch] 35  [val] 0.396 [test] 0.411
+  [epoch] 36  [val] 0.395 [test] 0.411
+  [epoch] 37  [val] 0.396 [test] 0.411
+* [epoch] 38  [val] 0.397 [test] 0.412
+* [epoch] 39  [val] 0.399 [test] 0.411
+  [epoch] 40  [val] 0.397 [test] 0.411
+  [epoch] 41  [val] 0.396 [test] 0.411
+  [epoch] 42  [val] 0.396 [test] 0.412
+  [epoch] 43  [val] 0.398 [test] 0.412
+  [epoch] 44  [val] 0.398 [test] 0.412
+  [epoch] 45  [val] 0.398 [test] 0.413
+  [epoch] 46  [val] 0.397 [test] 0.414
+  [epoch] 47  [val] 0.396 [test] 0.412
+  [epoch] 48  [val] 0.397 [test] 0.413
+  [epoch] 49  [val] 0.398 [test] 0.412
+  [epoch] 50  [val] 0.397 [test] 0.411
+  [epoch] 51  [val] 0.396 [test] 0.411
+  [epoch] 52  [val] 0.397 [test] 0.412
+  [epoch] 53  [val] 0.398 [test] 0.411
+  [epoch] 54  [val] 0.398 [test] 0.412
+  [epoch] 55  [val] 0.399 [test] 0.412
+  [epoch] 56  [val] 0.398 [test] 0.413
+
+[Summary]
+best epoch:  39
+val score:  0.3994887525562372
+test score: 0.4107676969092722
